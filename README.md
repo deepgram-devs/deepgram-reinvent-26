@@ -2,6 +2,10 @@
 
 Wreckless Auto Claims is a voice agent for auto insurance claims. Policyholders call to hear where their claim stands, and Wreckless staff ask questions that search every claim at once. It's built with Deepgram Flux speech-to-text and text-to-speech, Pipecat, Amazon Bedrock, and AWS Strands, and a Next.js claims UI shows the claim on screen while the agent talks about it.
 
+[![Watch the Wreckless Auto Claims demo on YouTube](https://img.youtube.com/vi/8LN3-X7hLmQ/maxresdefault.jpg)](https://youtu.be/8LN3-X7hLmQ)
+
+▶️ [Watch the demo on YouTube](https://youtu.be/8LN3-X7hLmQ)
+
 ### Built from the AWS and Deepgram workshop
 
 This project started from [pipecat-ai/aws-deepgram-workshop](https://github.com/pipecat-ai/aws-deepgram-workshop), the starter code for the AWS Workshop [Building intelligent voice AI agents with Amazon Nova Sonic, Amazon Bedrock and Pipecat](https://catalog.workshops.aws/voice-ai-agents/en-US). If you want to learn how a Pipecat voice agent comes together step by step, start with the workshop. It also sets up the AWS environment this code needs, including the Bedrock knowledge base, so follow its setup instructions before you run this agent.
